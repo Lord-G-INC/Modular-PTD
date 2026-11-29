@@ -1,0 +1,26 @@
+{
+  "Name": "Screen Tint Area",
+  "Author": "VTXG, Bavario, Puffy",
+  "Description": "Applies a color tint effect to the screen.",
+  "SupportedGames": ["SB4"],
+  "ModuleData": [
+    {
+      "NameObjFactory": [
+        {
+          "Name": "ScreenTintArea",
+          "Function": "createExtActor<krp::ScreenTintArea>",
+          "Include": "ScreenTintArea.h"
+        }
+      ]
+    },
+    {
+      "AreaObjMgr" : [
+        {
+          "Name" : "ScreenTintArea",
+          "MaxCount" : "16",
+          "Function" : "AreaObjContainer::createManager<AreaObjMgr>"
+        }
+      ]
+    }
+  ]
+}

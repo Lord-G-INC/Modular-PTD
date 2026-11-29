@@ -1,0 +1,17 @@
+{
+  "Name": "Skewer",
+  "Author": "VTXG, Bavario",
+  "Description": "Port of the 3DL skewer obstacles.",
+  "SupportedGames": ["SB4"],
+  "ModuleData": [
+    {
+      "NameObjFactory" : [
+        {
+          "Name" : "SpikeStick",
+          "Function" : "createExtActor<krp::SpikeStick>",
+          "Include" : "SpikeStick.h"
+        }
+      ]
+    }
+  ]
+}
