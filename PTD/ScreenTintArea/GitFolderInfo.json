@@ -1,0 +1,9 @@
+{
+  "Version": 1,
+  "Files": [
+    "build/ScreenTintArea.o",
+    "include/ScreenTintArea.h",
+    "README.md",
+    "source/ScreenTintArea.cpp"
+  ]
+}

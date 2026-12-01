@@ -1,0 +1,10 @@
+{
+  "Version": 1,
+  "Files": [
+    "build/SpikeStick.o",
+    "disc/ObjectData/SpikeStick.arc",
+    "include/SpikeStick.h",
+    "README.md",
+    "source/SpikeStick.cpp"
+  ]
+}
