@@ -1,7 +1,6 @@
 {
-  "Version": 1,
+  "Version": 2,
   "Files": [
-    "build/SpikeStick.o",
     "disc/ObjectData/SpikeStick.arc",
     "include/SpikeStick.h",
     "README.md",
